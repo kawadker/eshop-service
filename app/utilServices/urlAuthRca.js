@@ -1,0 +1,27 @@
+module.exports.urlRca = {
+    '/user/getall': [1, 2],
+    '/user/update': [1, 2],
+    '/user/getuser': [1],
+    '/user/delete/:user_id': [1, 2],
+    '/product/addproduct': [1, 2],
+    '/product/addbulkproduct': [1, 2],
+    '/cofiguration/addconfig': [1],
+    '/cofiguration/getconfig': [1, 2, 3, 4, 5],
+    '/cofiguration/getallconfig': [1],
+    '/cofiguration/updateconfig': [1],
+    '/product/update': [1, 2],
+    '/product/upload/images': [1, 2],
+    '/product/add/cart': [1, 2, 3],
+    '/product/get/cart': [1, 2, 3],
+    '/product/get/cartcount': [1, 2, 3],
+    '/product/cart/delete/:id': [1, 2, 3],
+    '/user/get/userrole': [1, 2],
+    '/product/get/orders': [1, 2, 3],
+    '/product/add/order': [1, 2, 3, 4],
+    '/product/get/order/count': [1, 2],
+    '/product/add/bulk/order': [1, 2, 3, 4],
+    '/cofiguration/get/orderconfig': [1, 2, 3, 4],
+    '/cofiguration/add/orderconfig': [1, 2],
+    '/cofiguration/delete/orderconfig/:id': [1, 2]
+    // ''
+}

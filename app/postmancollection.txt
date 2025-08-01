@@ -1,0 +1,7 @@
+curl --location --request POST 'http://localhost:3000/api/product/add/cart' \
+--header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyRGF0YSI6eyJ1c2VyX2lkIjo0LCJmaXJzdF9uYW1lIjoibGFsaXQiLCJsYXN0X25hbWUiOiJsYWxpdCIsIm1vYmlsZSI6Ijk5MTA3NDUwNTIiLCJlbWFpbCI6ImxhbGl0a2F3YWRrZXIwM0BnbWFpbC5jb20iLCJjcmVhdGVkX2F0IjoiMjAyMy0wMi0wMVQxMTo1MjoyOC4xNjFaIiwibGFzdF9sb2dpbiI6IjIwMjMtMDItMDFUMTE6NTI6MzcuNDg2WiIsInJvbGUiOjMsImRpc2FibGVkIjpmYWxzZSwib3JnX2lkIjoxLCJ1cGRhdGVkX2F0IjoiMjAyMy0wMi0wN1QwNTo1OTowOC4xMTlaIiwiaWQiOjIsInVzZXJfcm9sZSI6MywiZGVzY3JpcHRpb24iOiJVc2VyIiwidXJscyI6W119LCJpYXQiOjE2NzYwMjI4ODF9.TLDbN5bxCrj4NyU33Nv13d26ZobYnBy2nibQAlMN0QI' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "product_id": 2,
+    "quantity": 3
+}'
